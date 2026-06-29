@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.LaksakandaCollector" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#00180F</item>
+        <item name="android:navigationBarColor">#FFF7E8</item>
+    </style>
+</resources>

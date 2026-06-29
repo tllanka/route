@@ -1,0 +1,101 @@
+{
+  "project_info": {
+    "project_number": "280411824617",
+    "firebase_url": "https://laksakanda-collector-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "laksakanda-collector",
+    "storage_bucket": "laksakanda-collector.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:280411824617:android:15a0bfed850d1b221e2b78",
+        "android_client_info": {
+          "package_name": "com.laksakanda.collector"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "280411824617-at664auk4ganimgb0kr2k27a6bd6d207.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.laksakanda.collector",
+            "certificate_hash": "bdf9986f995fdb8bc5ffb8cd18faefc6fb116016"
+          }
+        },
+        {
+          "client_id": "280411824617-gc0d2g6ge8olf3r115ngpgebs08cgu62.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.laksakanda.collector",
+            "certificate_hash": "6f99819b5d536b778f0f40e2979d405d70ef8457"
+          }
+        },
+        {
+          "client_id": "280411824617-fqo9ltj48c16363a841o5p2egaqmgolg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAt_WyC0MC45hHh_mNS7H4jxJdqC7vdyXo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "280411824617-fqo9ltj48c16363a841o5p2egaqmgolg.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:280411824617:android:31019af4f8ba65af1e2b78",
+        "android_client_info": {
+          "package_name": "com.laksakanda.ownerdashboard"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "280411824617-ai3o83frtdv998ng9gftiqsgtkuvq0ac.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.laksakanda.ownerdashboard",
+            "certificate_hash": "e475676909495d2b6cd98da91a60ca5fa3fd522b"
+          }
+        },
+        {
+          "client_id": "280411824617-tvsuidad5a3tcmr7kqmuig1ovl8vs3ch.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.laksakanda.ownerdashboard",
+            "certificate_hash": "6f99819b5d536b778f0f40e2979d405d70ef8457"
+          }
+        },
+        {
+          "client_id": "280411824617-fqo9ltj48c16363a841o5p2egaqmgolg.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAt_WyC0MC45hHh_mNS7H4jxJdqC7vdyXo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "280411824617-fqo9ltj48c16363a841o5p2egaqmgolg.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
